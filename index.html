@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <style>
+
+            .absolute {
+                position: absolute;
+                left: 50px;
+                top: 0px;
+                border: 3px solid blue;
+            }
+
+            .relative {
+                position: absolute;
+                left: 50px;
+            }
+            .sticky{
+                position: relative;
+                top: 1px;
+                left: 20px;
+                width:100px;
+                border: 3px solid gray;
+            }
+            .fixed{
+                position: fixed;
+                top: 1px;
+                left: 20px;
+                width:100px;
+                border: 3px solid gray;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            No position
+        </div>
+
+        <div class="relative">
+            This is an example of relative
+
+            <div class="absolute">
+            This is an example of relative
+        </div>
+
+        </div><
+
+        
+        <div class="sticky">
+            This is an example of relative
+        </div>
+
+        <div class="fixed">
+            This is an example of relative
+        </div>
+
+
+    </body>
+
+</html>
